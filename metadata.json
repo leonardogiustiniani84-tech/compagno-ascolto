@@ -1,0 +1,6 @@
+{
+  "name": "The Story of Classical – Compagno d'Ascolto",
+  "description": "Compagno d'ascolto interattivo basato su The Story of Classical di Guy Jones, con guida sincronizzata ai 10 brani, analisi delle 8 epoche, tutor musicologico AI e quiz dinamico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
